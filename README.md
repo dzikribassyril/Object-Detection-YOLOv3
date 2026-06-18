@@ -10,6 +10,12 @@ pinned: false
 
 Project ini mengimplementasikan instruksi dari PDF **Python Image Processing Cookbook 2020, Chapter 8: Object Detection with YOLO V3**. Program memakai model YOLOv3 pretrained pada dataset MS-COCO, memproses gambar dengan OpenCV DNN, melakukan non-maximum suppression, lalu menyimpan gambar hasil deteksi beserta ringkasan JSON.
 
+## Demo Online
+
+Aplikasi Gradio sudah dideploy di Hugging Face Spaces:
+
+[https://huggingface.co/spaces/dzikribm/Object_Detection_YOLOv3](https://huggingface.co/spaces/dzikribm/Object_Detection_YOLOv3)
+
 ## Struktur Folder
 
 ```text
@@ -17,6 +23,7 @@ Project ini mengimplementasikan instruksi dari PDF **Python Image Processing Coo
 ├── images/                 # gambar input
 ├── models/yolov3/          # cfg, weights, dan nama kelas COCO
 ├── outputs/                # gambar hasil dan JSON deteksi
+├── Screenshoot/            # screenshot aplikasi dan hasil pengujian
 ├── src/
 │   ├── download_assets.py  # unduh cfg, weights, dan sample image
 │   └── yolo_detector.py    # program utama object detection
@@ -83,6 +90,22 @@ Alur aplikasi:
 
 - Gambar hasil anotasi: `outputs/dog_yolov3.jpg`
 - Ringkasan deteksi: `outputs/detections.json`
+
+## Contoh Hasil
+
+Tampilan awal aplikasi:
+
+![Tampilan awal aplikasi](Screenshoot/image_1.png)
+
+Hasil deteksi pada sample `dog.jpg`:
+
+![Hasil deteksi pada aplikasi](Screenshoot/image_3.png)
+
+Output gambar anotasi:
+
+![Output hasil deteksi dog.jpg](Screenshoot/hasil_dog.webp)
+
+Pada sample `dog.jpg`, model mendeteksi objek `dog`, `bicycle`, dan `truck` dengan confidence tinggi.
 
 ## Catatan Implementasi
 
