@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+outputs/
+models/yolov3/yolov3.weights
+pdf_text.txt
+*.pdf
